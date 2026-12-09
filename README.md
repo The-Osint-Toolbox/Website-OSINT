@@ -205,6 +205,8 @@
    <p>Designed to scrape and extract emails, phone numbers, and social media links or other URLs from websites.</p>
   <li><a href="http://www.websitedown.info/">Website Down</a></li>
    <p>Website Down status checker tool to test any site's reachability in real-time.</p>     
+  <li><a href="https://www.12hpy.com/tools/website-down-checker?utm_source=website-osint&utm_medium=listing">Website Down Checker (12happy)</a></li>
+   <p>Free check of any URL from New York, Amsterdam and Tel Aviv: status code, response time and SSL expiry.</p>
   <li><a href="https://website.informer.com/">Website Informer</a></li> 
    <p>Get a quick aggregated view of everything the Web can promptly tell you about a website.</p>     
   <li><a href="https://well-known.dev/">Well-Known</a></li> 
