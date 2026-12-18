@@ -181,6 +181,8 @@
    <p>All in One Subdomain Finder Tool is a tool to search for subdomains of an inputted domain.</p>
   <li><a href="https://synapsint.com/">Synapslnnt</a></li>
    <p>The unified OSINT research tool.</p>
+  <li><a href="https://urldater.app/">URL Dater</a></li> 
+   <p>URL Dater is a utility that helps researchers by providing reliable sources of information about the age of a website and its content.</p>
   <li><a href="https://urldna.io/">URL DNA</a></li>
    <p>Web analysis tool designed to provide in-depth insights into websites.</p>
   <li><a href="https://urlscan.io/">Urlscan</a></li> 
