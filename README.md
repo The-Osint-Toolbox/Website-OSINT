@@ -235,6 +235,7 @@
     </tr>
   </table> 
 <ul>
+    <li><a href="https://www.anonymflow.com/en/tools/dns-leak-test">AnonymFlow DNS Leak Test</a></li>
     <li><a href="https://www.bigdomaindata.com/reverse-whois/">BigDomainData</a></li>
     <li><a href="https://github.com/blacklanternsecurity/cloudcheck">Cloudcheck</a></li>
     <li><a href="https://demo.cyberbro.net/">Cyberbro</a></li>
