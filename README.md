@@ -93,6 +93,8 @@
     </tr>
 </table> 
 <ul>
+  <li><a href="https://agencyx.dev/tools/dns-checker">AgencyX DNS Checker</a></li>
+   <p>Shows where a domain points, its DNS host, name servers, MX, SPF and CAA records, with a report link to share.</p>
   <li><a href="https://huggingface.co/spaces/JournalistsonHF/ai-scraper">AI Scraper</a></li>
    <p>Easily scrape and summarize web content using advanced AI model</p>
   <li><a href="https://awesometechstack.com/">Awesome Tech Stack</a></li>
